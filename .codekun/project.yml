@@ -1,0 +1,5 @@
+# The folder of each service of Codekun, relative to this project's folder.
+# Written by Codekun; commit it so that other computers find the folders.
+version: 1
+services:
+  "ZEGEBUDDBOB4LZQAETCJLCK7T4": "."
